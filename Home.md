@@ -14,17 +14,17 @@ Interpret model performance to support potential healthcare decision-making.
 
 ## 🔍 Key Steps:
 
-Data Cleaning: Handled missing or zero values in medically sensitive fields like glucose, insulin, and skin thickness.
+### Data Cleaning: Handled missing or zero values in medically sensitive fields like glucose, insulin, and skin thickness.
 
-Exploratory Data Analysis (EDA): Identified patterns, distributions, and correlations in the dataset.
+### Exploratory Data Analysis (EDA): Identified patterns, distributions, and correlations in the dataset.
 
-Model Building:
+### Model Building:
 
 Tested various ML algorithms: Logistic Regression, K-Nearest Neighbors, Random Forest, Decision Trees.
 
 Used train-test split for validation.
 
-Evaluation Metrics:
+### Evaluation Metrics:
 
 Accuracy, Precision, Recall, F1-score
 
