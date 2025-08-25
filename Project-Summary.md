@@ -1,4 +1,4 @@
-# Project Summary: Diabetes Prediction using Machine Learning
+# Diabetes Prediction using Machine Learning
 
 This project focuses on building a machine learning model to predict whether an individual is likely to develop diabetes based on diagnostic health indicators. Using the PIMA Indian Diabetes dataset, the model leverages clinical features such as glucose level, blood pressure, BMI, age, and more to classify patients as diabetic or non-diabetic.
 
@@ -14,9 +14,13 @@ Interpret model performance to support potential healthcare decision-making.
 
 ## 🔍 Key Steps:
 
-### Data Cleaning: Handled missing or zero values in medically sensitive fields like glucose, insulin, and skin thickness.
+### Data Cleaning: 
 
-### Exploratory Data Analysis (EDA): Identified patterns, distributions, and correlations in the dataset.
+Handled missing or zero values in medically sensitive fields like glucose, insulin, and skin thickness.
+
+### Exploratory Data Analysis (EDA): 
+
+Identified patterns, distributions, and correlations in the dataset.
 
 ### Model Building:
 
